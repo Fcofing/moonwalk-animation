@@ -74,7 +74,7 @@ moonwalk-animation/
 ├── LICENSE
 ├── requirements.txt
 ├── .gitignore
-└── screenshots/
+└── moonwalk.png
 ```
 
 ---
